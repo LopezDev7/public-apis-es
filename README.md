@@ -250,6 +250,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 
 | Nombre | Descripción | Auth | HTTPS | CORS |
 |---|---|---|---|---|
+| [Astroletra](https://astroletra.com/datos/api/) | Cielo del día con efemérides JPL DE440: fase y signo de la Luna, aspectos exactos con hora local, retrógrados y próxima lunación. | No | Sí | Sí |
 | [Data USA](https://datausa.io/about/api/) | Datos públicos de EE. UU. | No | Sí | Sí |
 | [NASA](https://api.nasa.gov/) | Imágenes y datos de la NASA. | apiKey | Sí | Sí |
 | [SpaceX](https://github.com/r-spacex/SpaceX-API) | Lanzamientos y cápsulas de SpaceX. | No | Sí | Sí |
