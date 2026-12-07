@@ -126,6 +126,7 @@
     { "categoria": "Otros", "nombre": "Astroletra", "url": "https://astroletra.com/datos/api/", "descripcion": "Cielo del día con efemérides JPL DE440: fase y signo de la Luna, aspectos exactos con hora local, retrógrados y próxima lunación.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "Data USA", "url": "https://datausa.io/about/api/", "descripcion": "Datos públicos de EE. UU.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "NASA", "url": "https://api.nasa.gov/", "descripcion": "Imágenes y datos de la NASA.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
+    { "categoria": "Otros", "nombre": "Poptin API", "url": "https://developers.poptin.com/docs/getting-started", "descripcion": "Gestiona ventanas emergentes, formularios, contactos, conversiones y campañas de correo electrónico.", "auth": "apiKey", "https": "Sí", "cors": "Desconocido" },
     { "categoria": "Otros", "nombre": "SpaceX", "url": "https://github.com/r-spacex/SpaceX-API", "descripcion": "Lanzamientos y cápsulas de SpaceX.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "TheCocktailDB", "url": "https://www.thecocktaildb.com/api.php", "descripcion": "Recetas de cócteles.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "TheMealDB", "url": "https://www.themealdb.com/api.php", "descripcion": "Recetas de comida de todo el mundo.", "auth": "apiKey", "https": "Sí", "cors": "Sí" }
