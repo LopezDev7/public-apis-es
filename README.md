@@ -6,7 +6,7 @@
 ![Licencia](https://img.shields.io/github/license/LopezDev7/public-apis-es?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Lista curada de **APIs públicas y gratuitas** documentadas en español, con **104 APIs** organizadas en **23 categorías**.
+Lista curada de **APIs públicas y gratuitas** documentadas en español, con **105 APIs** organizadas en **23 categorías**.
 
 Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus proyectos, demos y side projects. No listamos APIs que pidan pagar por empezar.
 
@@ -255,6 +255,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 | [Astroletra](https://astroletra.com/datos/api/) | Cielo del día con efemérides JPL DE440: fase y signo de la Luna, aspectos exactos con hora local, retrógrados y próxima lunación. | No | Sí | Sí |
 | [Data USA](https://datausa.io/about/api/) | Datos públicos de EE. UU. | No | Sí | Sí |
 | [NASA](https://api.nasa.gov/) | Imágenes y datos de la NASA. | apiKey | Sí | Sí |
+| [Poptin API](https://developers.poptin.com/docs/getting-started) | Gestiona ventanas emergentes, formularios, contactos, conversiones y campañas de correo electrónico. | apiKey | Sí | Desconocido |
 | [SpaceX](https://github.com/r-spacex/SpaceX-API) | Lanzamientos y cápsulas de SpaceX. | No | Sí | Sí |
 | [TheCocktailDB](https://www.thecocktaildb.com/api.php) | Recetas de cócteles. | apiKey | Sí | Sí |
 | [TheMealDB](https://www.themealdb.com/api.php) | Recetas de comida de todo el mundo. | apiKey | Sí | Sí |
