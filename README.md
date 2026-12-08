@@ -76,6 +76,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 | [CoinGecko](https://www.coingecko.com/en/api) | Datos de más de 10.000 criptomonedas. | No | Sí | Sí |
 | [CoinPaprika](https://api.coinpaprika.com/) | Precios, noticias y eventos de criptomonedas. | No | Sí | Sí |
 | [Melega Space](https://melega.space/developers) | Catálogo beta de endpoints públicos de solo lectura para descubrir proyectos Web3; consultas no comerciales con atribución. | No | Sí | Sí |
+| [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/) | Especificación OpenAPI y servidor MCP de documentación sin clave (`https://imbawallet.com/mcp/docs`) + API Ed25519 para tarjetas virtuales Visa/Mastercard, eSIMs (150+ países) y tarjetas regalo con USDT/TON/BTC. | No (docs) / Ed25519 | Sí | Sí |
 
 ### Datos abiertos (España)
 
