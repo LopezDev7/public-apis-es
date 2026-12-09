@@ -6,7 +6,7 @@
 ![Licencia](https://img.shields.io/github/license/LopezDev7/public-apis-es?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Lista curada de **APIs públicas y gratuitas** documentadas en español, con **104 APIs** organizadas en **23 categorías**.
+Lista curada de **APIs públicas y gratuitas** documentadas en español, con **105 APIs** organizadas en **23 categorías**.
 
 Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus proyectos, demos y side projects. No listamos APIs que pidan pagar por empezar.
 
@@ -84,6 +84,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 | [Datos abiertos Ayuntamiento de Madrid](https://datos.madrid.es/) | Datos abiertos de la ciudad de Madrid. | No | Sí | Desconocido |
 | [datos.gob.es](https://datos.gob.es/) | Portal de datos abiertos del Gobierno de España. | No | Sí | Desconocido |
 | [INE](https://servicios.ine.es/wstempus/) | Series estadísticas oficiales de España (TEMPUS). | No | Sí | Desconocido |
+| [Ojo de Fuego](https://ojodefuego.com/api/publico/openapi.json) | Oposiciones de bombero en España: convocatorias, documentos oficiales y plazas sin convocar. | No | Sí | No |
 
 ### Datos abiertos (Colombia)
 
