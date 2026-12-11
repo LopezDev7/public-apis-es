@@ -90,6 +90,7 @@
     { "categoria": "Imágenes", "nombre": "Unsplash", "url": "https://unsplash.com/developers", "descripcion": "Fotos de alta calidad.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Juegos", "nombre": "Board Game Geek", "url": "https://boardgamegeek.com/wiki/page/BGG_XML_API", "descripcion": "Datos de juegos de mesa.", "auth": "No", "https": "Sí", "cors": "No" },
     { "categoria": "Juegos", "nombre": "Chess.com", "url": "https://www.chess.com/news/view/published-data-api", "descripcion": "Jugadores, partidas y rankings.", "auth": "No", "https": "Sí", "cors": "Desconocido" },
+    { "categoria": "Juegos", "nombre": "Lotería Online", "url": "https://loteriacards.com/es/api/", "descripcion": "Las 54 cartas de la Lotería mexicana con versos, en CSV y JSON (CC BY 4.0).", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Juegos", "nombre": "PokeAPI", "url": "https://pokeapi.co/", "descripcion": "Todo sobre Pokémon.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Juegos", "nombre": "Pokemon TCG", "url": "https://pokemontcg.io/", "descripcion": "Cartas del TCG de Pokémon.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Juegos", "nombre": "Rick and Morty", "url": "https://rickandmortyapi.com/", "descripcion": "Personajes, episodios y localizaciones.", "auth": "No", "https": "Sí", "cors": "Sí" },
