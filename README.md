@@ -6,7 +6,7 @@
 ![Licencia](https://img.shields.io/github/license/LopezDev7/public-apis-es?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Lista curada de **APIs públicas y gratuitas** documentadas en español, con **104 APIs** organizadas en **23 categorías**.
+Lista curada de **APIs públicas y gratuitas** documentadas en español, con **105 APIs** organizadas en **23 categorías**.
 
 Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus proyectos, demos y side projects. No listamos APIs que pidan pagar por empezar.
 
@@ -169,6 +169,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 |---|---|---|---|---|
 | [Board Game Geek](https://boardgamegeek.com/wiki/page/BGG_XML_API) | Datos de juegos de mesa. | No | Sí | No |
 | [Chess.com](https://www.chess.com/news/view/published-data-api) | Jugadores, partidas y rankings. | No | Sí | Desconocido |
+| [Lotería Online](https://loteriacards.com/es/api/) | Las 54 cartas de la Lotería mexicana con versos, en CSV y JSON (CC BY 4.0). | No | Sí | Sí |
 | [PokeAPI](https://pokeapi.co/) | Todo sobre Pokémon. | No | Sí | Sí |
 | [Pokemon TCG](https://pokemontcg.io/) | Cartas del TCG de Pokémon. | apiKey | Sí | Sí |
 | [Rick and Morty](https://rickandmortyapi.com/) | Personajes, episodios y localizaciones. | No | Sí | Sí |
