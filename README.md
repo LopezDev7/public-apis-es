@@ -6,7 +6,7 @@
 ![Licencia](https://img.shields.io/github/license/LopezDev7/public-apis-es?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Lista curada de **APIs públicas y gratuitas** documentadas en español, con **104 APIs** organizadas en **23 categorías**.
+Lista curada de **APIs públicas y gratuitas** documentadas en español, con **105 APIs** organizadas en **23 categorías**.
 
 Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus proyectos, demos y side projects. No listamos APIs que pidan pagar por empezar.
 
@@ -126,6 +126,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 
 | Nombre | Descripción | Auth | HTTPS | CORS |
 |---|---|---|---|---|
+| [AI Science Tracker](https://aisciencetracker.org/es/dataset.html) | Resultados científicos con ayuda de IA por disciplina, año o DOI, con enlaces a las fuentes originales. | No | Sí | Sí |
 | [Google Books](https://developers.google.com/books) | Busca libros en Google Books. | No | Sí | Sí |
 | [Open Trivia DB](https://opentdb.com/) | Preguntas de trivia para tus juegos. | No | Sí | No |
 | [University Domains](http://universities.hipolabs.com/) | Dominios de universidades del mundo. | No | No | Desconocido |
