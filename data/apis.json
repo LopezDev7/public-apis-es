@@ -67,6 +67,7 @@
     { "categoria": "Deportes", "nombre": "Football-Data.org", "url": "https://www.football-data.org/", "descripcion": "Datos de fútbol europeo.", "auth": "apiKey", "https": "Sí", "cors": "No" },
     { "categoria": "Deportes", "nombre": "MLB Stats API", "url": "https://statsapi.mlb.com/", "descripcion": "Estadísticas de las Grandes Ligas.", "auth": "No", "https": "Sí", "cors": "No" },
     { "categoria": "Deportes", "nombre": "TheSportsDB", "url": "https://www.thesportsdb.com/", "descripcion": "Deportes, ligas y equipos.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
+    { "categoria": "Educación", "nombre": "AI Science Tracker", "url": "https://aisciencetracker.org/es/dataset.html", "descripcion": "Resultados científicos con ayuda de IA por disciplina, año o DOI, con enlaces a las fuentes originales.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Educación", "nombre": "Google Books", "url": "https://developers.google.com/books", "descripcion": "Busca libros en Google Books.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Educación", "nombre": "Open Trivia DB", "url": "https://opentdb.com/", "descripcion": "Preguntas de trivia para tus juegos.", "auth": "No", "https": "Sí", "cors": "No" },
     { "categoria": "Educación", "nombre": "University Domains", "url": "http://universities.hipolabs.com/", "descripcion": "Dominios de universidades del mundo.", "auth": "No", "https": "No", "cors": "Desconocido" },
