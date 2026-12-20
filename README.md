@@ -6,7 +6,7 @@
 ![Licencia](https://img.shields.io/github/license/LopezDev7/public-apis-es?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Lista curada de **APIs públicas y gratuitas** documentadas en español, con **104 APIs** organizadas en **23 categorías**.
+Lista curada de **APIs públicas y gratuitas** documentadas en español, con **105 APIs** organizadas en **23 categorías**.
 
 Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus proyectos, demos y side projects. No listamos APIs que pidan pagar por empezar.
 
@@ -54,6 +54,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 
 | Nombre | Descripción | Auth | HTTPS | CORS |
 |---|---|---|---|---|
+| [Anime (Data and APIs)](https://dataandapis.com/es/apis/anime) | Unos 22.000 títulos de anime con sinopsis, géneros, temporadas, puntuaciones y pósteres, en inglés, español y portugués (500 tokens gratis al mes). | apiKey | Sí | No |
 | [AnimeChan](https://animechan.xyz/) | Frases y citas de anime. | No | Sí | Sí |
 | [Jikan](https://jikan.moe/) | API no oficial de MyAnimeList. | No | Sí | Sí |
 

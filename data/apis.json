@@ -32,6 +32,7 @@
     { "categoria": "Animales", "nombre": "TheDogAPI", "url": "https://thedogapi.com/", "descripcion": "Fotos y razas de perros.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Animes", "nombre": "AnimeChan", "url": "https://animechan.xyz/", "descripcion": "Frases y citas de anime.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Animes", "nombre": "Jikan", "url": "https://jikan.moe/", "descripcion": "API no oficial de MyAnimeList.", "auth": "No", "https": "Sí", "cors": "Sí" },
+    { "categoria": "Animes", "nombre": "Anime (Data and APIs)", "url": "https://dataandapis.com/es/apis/anime", "descripcion": "Unos 22.000 títulos de anime con sinopsis, géneros, temporadas, puntuaciones y pósteres, en inglés, español y portugués (500 tokens gratis al mes).", "auth": "apiKey", "https": "Sí", "cors": "No" },
     { "categoria": "Anticipación meteorológica", "nombre": "7Timer!", "url": "https://www.7timer.info/", "descripcion": "Previsión meteorológica detallada.", "auth": "No", "https": "Sí", "cors": "No" },
     { "categoria": "Anticipación meteorológica", "nombre": "AEMET (España)", "url": "https://opendata.aemet.es/", "descripcion": "Datos meteorológicos oficiales de España.", "auth": "apiKey", "https": "Sí", "cors": "Desconocido" },
     { "categoria": "Anticipación meteorológica", "nombre": "Open-Meteo", "url": "https://open-meteo.com/", "descripcion": "Previsión del tiempo sin necesidad de clave.", "auth": "No", "https": "Sí", "cors": "Sí" },
