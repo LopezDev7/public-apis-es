@@ -129,6 +129,7 @@
     { "categoria": "Otros", "nombre": "NASA", "url": "https://api.nasa.gov/", "descripcion": "Imágenes y datos de la NASA.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "SpaceX", "url": "https://github.com/r-spacex/SpaceX-API", "descripcion": "Lanzamientos y cápsulas de SpaceX.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "TheCocktailDB", "url": "https://www.thecocktaildb.com/api.php", "descripcion": "Recetas de cócteles.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
+    { "categoria": "Otros", "nombre": "Public Holidays (Data and APIs)", "url": "https://dataandapis.com/es/apis/public-holidays", "descripcion": "Feriados de 204 países y territorios de 2020 a 2028, con alcance regional y fines de semana largos (500 tokens gratis al mes).", "auth": "apiKey", "https": "Sí", "cors": "No" },
     { "categoria": "Otros", "nombre": "TheMealDB", "url": "https://www.themealdb.com/api.php", "descripcion": "Recetas de comida de todo el mundo.", "auth": "apiKey", "https": "Sí", "cors": "Sí" }
   ]
 }
