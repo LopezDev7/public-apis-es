@@ -124,6 +124,7 @@
     { "categoria": "Videos", "nombre": "GetYouTubeTranscript", "url": "https://getyoutubetranscript.com/docs", "descripcion": "Transcripciones de vídeos de YouTube con marcas de tiempo, en cualquier idioma de subtítulos.", "auth": "apiKey", "https": "Sí", "cors": "Desconocido" },
     { "categoria": "Videos", "nombre": "YouTube Data API", "url": "https://developers.google.com/youtube/v3", "descripcion": "Vídeos, canales y playlists de YouTube.", "auth": "apiKey", "https": "Sí", "cors": "No" },
     { "categoria": "Otros", "nombre": "Astroletra", "url": "https://astroletra.com/datos/api/", "descripcion": "Cielo del día con efemérides JPL DE440: fase y signo de la Luna, aspectos exactos con hora local, retrógrados y próxima lunación.", "auth": "No", "https": "Sí", "cors": "Sí" },
+    { "categoria": "Otros", "nombre": "B2B Influencers", "url": "https://b2binfluencer.marketing/for-agents/", "descripcion": "Busca creadores, boletines y pódcasts B2B por tema.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "Data USA", "url": "https://datausa.io/about/api/", "descripcion": "Datos públicos de EE. UU.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "NASA", "url": "https://api.nasa.gov/", "descripcion": "Imágenes y datos de la NASA.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "SpaceX", "url": "https://github.com/r-spacex/SpaceX-API", "descripcion": "Lanzamientos y cápsulas de SpaceX.", "auth": "No", "https": "Sí", "cors": "Sí" },
