@@ -66,6 +66,7 @@
     { "categoria": "Deportes", "nombre": "Balldontlie", "url": "https://www.balldontlie.io/", "descripcion": "Estadísticas de la NBA.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Deportes", "nombre": "Football-Data.org", "url": "https://www.football-data.org/", "descripcion": "Datos de fútbol europeo.", "auth": "apiKey", "https": "Sí", "cors": "No" },
     { "categoria": "Deportes", "nombre": "MLB Stats API", "url": "https://statsapi.mlb.com/", "descripcion": "Estadísticas de las Grandes Ligas.", "auth": "No", "https": "Sí", "cors": "No" },
+    { "categoria": "Deportes", "nombre": "SportScore", "url": "https://sportscore.es/developers/", "descripcion": "Resultados en directo, calendario, clasificaciones, goleadores y estadísticas de jugadores de fútbol, baloncesto, críquet y tenis.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Deportes", "nombre": "TheSportsDB", "url": "https://www.thesportsdb.com/", "descripcion": "Deportes, ligas y equipos.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Educación", "nombre": "Google Books", "url": "https://developers.google.com/books", "descripcion": "Busca libros en Google Books.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Educación", "nombre": "Open Trivia DB", "url": "https://opentdb.com/", "descripcion": "Preguntas de trivia para tus juegos.", "auth": "No", "https": "Sí", "cors": "No" },
