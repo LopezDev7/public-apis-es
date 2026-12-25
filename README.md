@@ -120,7 +120,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 | [Balldontlie](https://www.balldontlie.io/) | Estadísticas de la NBA. | No | Sí | Sí |
 | [Football-Data.org](https://www.football-data.org/) | Datos de fútbol europeo. | apiKey | Sí | No |
 | [MLB Stats API](https://statsapi.mlb.com/) | Estadísticas de las Grandes Ligas. | No | Sí | No |
-| [SportScore](https://sportscore.es/developers/) | Resultados en directo, calendario, clasificaciones, goleadores y estadísticas de jugadores de fútbol, baloncesto, críquet y tenis. | No | Sí | Sí |
+| [SportScore](https://sportscore.com/developers/) | Resultados en directo, calendario, clasificaciones, goleadores y estadísticas de jugadores de fútbol, baloncesto, críquet y tenis. | No | Sí | Sí |
 | [TheSportsDB](https://www.thesportsdb.com/) | Deportes, ligas y equipos. | apiKey | Sí | Sí |
 
 ### Educación
