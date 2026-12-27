@@ -127,6 +127,7 @@
     { "categoria": "Otros", "nombre": "Data USA", "url": "https://datausa.io/about/api/", "descripcion": "Datos públicos de EE. UU.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "NASA", "url": "https://api.nasa.gov/", "descripcion": "Imágenes y datos de la NASA.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "SpaceX", "url": "https://github.com/r-spacex/SpaceX-API", "descripcion": "Lanzamientos y cápsulas de SpaceX.", "auth": "No", "https": "Sí", "cors": "Sí" },
+    { "categoria": "Otros", "nombre": "Taro's Tarot Card Data", "url": "https://tarostarot.com/tarot-card-data", "descripcion": "API REST y conjunto de datos abierto (CC BY 4.0) de las 78 cartas del tarot con significados, palabras clave e imágenes de dominio público del mazo Rider-Waite-Smith de 1909.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "TheCocktailDB", "url": "https://www.thecocktaildb.com/api.php", "descripcion": "Recetas de cócteles.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "TheMealDB", "url": "https://www.themealdb.com/api.php", "descripcion": "Recetas de comida de todo el mundo.", "auth": "apiKey", "https": "Sí", "cors": "Sí" }
   ]
