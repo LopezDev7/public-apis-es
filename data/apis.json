@@ -128,6 +128,7 @@
     { "categoria": "Otros", "nombre": "NASA", "url": "https://api.nasa.gov/", "descripcion": "Imágenes y datos de la NASA.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "SpaceX", "url": "https://github.com/r-spacex/SpaceX-API", "descripcion": "Lanzamientos y cápsulas de SpaceX.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Otros", "nombre": "TheCocktailDB", "url": "https://www.thecocktaildb.com/api.php", "descripcion": "Recetas de cócteles.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
-    { "categoria": "Otros", "nombre": "TheMealDB", "url": "https://www.themealdb.com/api.php", "descripcion": "Recetas de comida de todo el mundo.", "auth": "apiKey", "https": "Sí", "cors": "Sí" }
+    { "categoria": "Otros", "nombre": "TheMealDB", "url": "https://www.themealdb.com/api.php", "descripcion": "Recetas de comida de todo el mundo.", "auth": "apiKey", "https": "Sí", "cors": "Sí" },
+    {"categoria": "Otros", "nombre": "Leadsets", "url": "https://www.leadsets.ai/docs", "descripcion": "Busca contactos y empresas B2B, enriquece datos y verifica correos electrónicos laborales.", "auth": "apiKey", "https": "Sí", "cors": "Desconocido"}
   ]
 }
