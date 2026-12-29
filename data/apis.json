@@ -63,6 +63,7 @@
     { "categoria": "Desarrollo", "nombre": "PyPI", "url": "https://pypi.org/", "descripcion": "Paquetes de Python.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Desarrollo", "nombre": "RandomUser", "url": "https://randomuser.me/", "descripcion": "Usuarios aleatorios para probar tus apps.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Desarrollo", "nombre": "ReqRes", "url": "https://reqres.in/", "descripcion": "API de prueba con datos de usuarios.", "auth": "No", "https": "Sí", "cors": "Desconocido" },
+    { "categoria": "Desarrollo", "nombre": "Zumpo", "url": "https://docs.zumpo.io/quickstart", "descripcion": "Programa publicaciones y recibe eventos por webhook. Dos cuentas gratis. Publicar en X tiene coste aparte.", "auth": "apiKey", "https": "Sí", "cors": "No" },
     { "categoria": "Deportes", "nombre": "Balldontlie", "url": "https://www.balldontlie.io/", "descripcion": "Estadísticas de la NBA.", "auth": "No", "https": "Sí", "cors": "Sí" },
     { "categoria": "Deportes", "nombre": "Football-Data.org", "url": "https://www.football-data.org/", "descripcion": "Datos de fútbol europeo.", "auth": "apiKey", "https": "Sí", "cors": "No" },
     { "categoria": "Deportes", "nombre": "MLB Stats API", "url": "https://statsapi.mlb.com/", "descripcion": "Estadísticas de las Grandes Ligas.", "auth": "No", "https": "Sí", "cors": "No" },

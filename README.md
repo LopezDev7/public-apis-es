@@ -6,7 +6,7 @@
 ![Licencia](https://img.shields.io/github/license/LopezDev7/public-apis-es?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Lista curada de **APIs públicas y gratuitas** documentadas en español, con **104 APIs** organizadas en **23 categorías**.
+Lista curada de **APIs públicas y gratuitas** documentadas en español, con **105 APIs** organizadas en **23 categorías**.
 
 Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus proyectos, demos y side projects. No listamos APIs que pidan pagar por empezar.
 
@@ -112,6 +112,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 | [PyPI](https://pypi.org/) | Paquetes de Python. | No | Sí | Sí |
 | [RandomUser](https://randomuser.me/) | Usuarios aleatorios para probar tus apps. | No | Sí | Sí |
 | [ReqRes](https://reqres.in/) | API de prueba con datos de usuarios. | No | Sí | Desconocido |
+| [Zumpo](https://docs.zumpo.io/quickstart) | Programa publicaciones y recibe eventos por webhook. Dos cuentas gratis. Publicar en X tiene coste aparte. | apiKey | Sí | No |
 
 ### Deportes
 
