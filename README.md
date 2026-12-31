@@ -6,7 +6,7 @@
 ![Licencia](https://img.shields.io/github/license/LopezDev7/public-apis-es?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Lista curada de **APIs públicas y gratuitas** documentadas en español, con **104 APIs** organizadas en **23 categorías**.
+Lista curada de **APIs públicas y gratuitas** documentadas en español, con **105 APIs** organizadas en **23 categorías**.
 
 Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus proyectos, demos y side projects. No listamos APIs que pidan pagar por empezar.
 
@@ -76,6 +76,7 @@ Sin clave, con clave gratuita o con OAuth: aquí tienes APIs reales para tus pro
 | [CoinGecko](https://www.coingecko.com/en/api) | Datos de más de 10.000 criptomonedas. | No | Sí | Sí |
 | [CoinPaprika](https://api.coinpaprika.com/) | Precios, noticias y eventos de criptomonedas. | No | Sí | Sí |
 | [Melega Space](https://melega.space/developers) | Catálogo beta de endpoints públicos de solo lectura para descubrir proyectos Web3; consultas no comerciales con atribución. | No | Sí | Sí |
+| [XMRList](https://xmrlist.com/api) | Negocios que aceptan Monero, exchanges donde cotiza, comisiones de red y avisos de seguridad. | No | Sí | Sí |
 
 ### Datos abiertos (España)
 
